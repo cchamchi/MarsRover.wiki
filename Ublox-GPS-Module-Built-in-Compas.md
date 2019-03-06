@@ -1,0 +1,1 @@
+https://www.instructables.com/id/Using-a-Hobby-Ace-Ublox-GPS-Module-Built-in-Compas/

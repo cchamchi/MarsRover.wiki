@@ -1,1 +1,8 @@
-http://firmware.ardupilot.org/Tools/Arduino/How%20to%20Build%20Ardupilot%20with%20Arduino.pdf
+Window
+
+http://ardupilot.org/dev/docs/building-ardupilot-with-arduino-windows.html
+
+mac
+
+http://ardupilot.org/dev/docs/building-the-code-on-mac.html
+
